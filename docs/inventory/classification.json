@@ -270,7 +270,7 @@
       "category": "reference/flags",
       "reason": "自建旗帜 v3.5；≥20MB 移 Release",
       "storage": "release",
-      "release_url": "https://github.com/pyt2023/DonHua/releases/download/assets-2026-11/%E8%81%94%E5%90%88%E6%97%97%E5%B8%9C-v3.5.png"
+      "release_url": "https://github.com/pyt2023/DonHua/releases/download/assets-2026-11/united-flag-v3.5.png"
     },
     {
       "old_path": "待使用/联合旗帜3.6(压缩至20MB以下).png",
@@ -843,6 +843,6 @@
   "release": {
     "tag": "assets-2026-11",
     "page": "https://github.com/pyt2023/DonHua/releases/tag/assets-2026-11",
-    "asset": "https://github.com/pyt2023/DonHua/releases/download/assets-2026-11/%E8%81%94%E5%90%88%E6%97%97%E5%B8%9C-v3.5.png"
+    "asset": "https://github.com/pyt2023/DonHua/releases/download/assets-2026-11/united-flag-v3.5.png"
   }
 }

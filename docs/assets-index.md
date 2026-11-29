@@ -147,4 +147,4 @@ projects/video-compat/   本次视频工程源码（迁移后新建）
 
 ## 大文件下载
 
-- `reference/flags/联合旗帜-v3.5.png`（20.55 MB）— [GitHub Release assets-2026-11](https://github.com/pyt2023/DonHua/releases/download/assets-2026-11/%E8%81%94%E5%90%88%E6%97%97%E5%B8%9C-v3.5.png)
+- `reference/flags/联合旗帜-v3.5.png`（20.55 MB）— [GitHub Release assets-2026-11](https://github.com/pyt2023/DonHua/releases/download/assets-2026-11/united-flag-v3.5.png)
