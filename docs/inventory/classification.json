@@ -1,0 +1,842 @@
+{
+  "generated_at": "2026-11-29T03:58:47.482Z",
+  "commit": "cb2ef29d6d6a007adbe817f8d7d219bb959b8389",
+  "rules": {
+    "naming": "中文可读名优先；机器名（u=…/哈希/播放器序号）改为「待识别-NNN」；去掉 URL 后缀 @700w、@wm_2 与尾部空格",
+    "skeleton": "brand/{logos,ui}；reference/{flags,icons,renders,portals,music,sfx}；waiting/images；archive/{deprecated,duplicates}",
+    "duplicates": "同内容只留一份，副本进 archive/duplicates，原名记入索引",
+    "deprecated": "文件名标注「不再使用/实验性」的进 archive/deprecated",
+    "large": "≥20MB 移 GitHub Release（当前仅 联合旗帜-v3.5），仓内留索引",
+    "project": "视频工程源码入 projects/video-compat/；成片与 node_modules 走 Release"
+  },
+  "directories": {
+    "brand/logos": "个人品牌标识",
+    "brand/ui": "界面组件素材",
+    "reference/flags": "阵营旗帜、徽标、单位立绘",
+    "reference/icons": "作品/阵营图标",
+    "reference/renders": "渲染图与场景背景",
+    "reference/portals": "门户动画视频",
+    "reference/music": "配乐（非商业用途）",
+    "reference/sfx": "音效",
+    "waiting/images": "未识别机器名图片，待人工确认",
+    "archive/deprecated": "明确不再使用的素材",
+    "archive/duplicates": "重复副本",
+    "projects/video-compat": "本次视频工程源码（迁移后新建）"
+  },
+  "counts": {
+    "keep": 7,
+    "archive/deprecated": 1,
+    "archive/duplicates": 2,
+    "brand": 5,
+    "reference/flags": 18,
+    "reference/icons": 3,
+    "reference/music": 10,
+    "reference/portals": 6,
+    "reference/renders": 3,
+    "reference/sfx": 1,
+    "waiting/images": 33
+  },
+  "rows": [
+    {
+      "old_path": "AGENTS.md",
+      "new_path": "AGENTS.md",
+      "kind": "doc",
+      "size": 465,
+      "category": "keep",
+      "reason": "仓库配置/工具，不属于素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/战锤40K人类帝国标志（背景难以去除，不再使用）.png",
+      "new_path": "archive/deprecated/战锤40K人类帝国标志.png",
+      "kind": "image",
+      "size": 1896743,
+      "category": "archive/deprecated",
+      "reason": "原文件名标注「不再使用」",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/01(1).png",
+      "new_path": "archive/duplicates/01(1).png",
+      "kind": "image",
+      "size": 6776,
+      "category": "archive/duplicates",
+      "reason": "与 待使用/01.png 内容相同，只留原件",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/06(1).png",
+      "new_path": "archive/duplicates/06(1).png",
+      "kind": "image",
+      "size": 4735,
+      "category": "archive/duplicates",
+      "reason": "与 进度条1.png 内容相同，只留原件",
+      "storage": "git"
+    },
+    {
+      "old_path": "东煌图标（碧蓝航线）.jpg",
+      "new_path": "brand/logos/东煌图标-碧蓝航线.jpg",
+      "kind": "image",
+      "size": 100357,
+      "category": "brand",
+      "reason": "个人品牌图标",
+      "storage": "git"
+    },
+    {
+      "old_path": "拳头图标.ico",
+      "new_path": "brand/logos/拳头图标.ico",
+      "kind": "image",
+      "size": 64800,
+      "category": "brand",
+      "reason": "个人品牌图标（ico）",
+      "storage": "git"
+    },
+    {
+      "old_path": "拳头图标.png",
+      "new_path": "brand/logos/拳头图标.png",
+      "kind": "image",
+      "size": 468355,
+      "category": "brand",
+      "reason": "个人品牌图标",
+      "storage": "git"
+    },
+    {
+      "old_path": "心.webp",
+      "new_path": "brand/logos/心.webp",
+      "kind": "image",
+      "size": 9892,
+      "category": "brand",
+      "reason": "个人品牌装饰",
+      "storage": "git"
+    },
+    {
+      "old_path": "进度条1.png",
+      "new_path": "brand/ui/进度条1.png",
+      "kind": "image",
+      "size": 4735,
+      "category": "brand",
+      "reason": "UI 组件素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "docs/agents/domain.md",
+      "new_path": "docs/agents/domain.md",
+      "kind": "doc",
+      "size": 1938,
+      "category": "keep",
+      "reason": "仓库配置/工具，不属于素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "docs/agents/issue-tracker.md",
+      "new_path": "docs/agents/issue-tracker.md",
+      "kind": "doc",
+      "size": 5206,
+      "category": "keep",
+      "reason": "仓库配置/工具，不属于素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "docs/agents/triage-labels.md",
+      "new_path": "docs/agents/triage-labels.md",
+      "kind": "doc",
+      "size": 1601,
+      "category": "keep",
+      "reason": "仓库配置/工具，不属于素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "docs/agents/workspace.yaml",
+      "new_path": "docs/agents/workspace.yaml",
+      "kind": "doc",
+      "size": 736,
+      "category": "keep",
+      "reason": "仓库配置/工具，不属于素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "gh-auth-wizard.ps1",
+      "new_path": "gh-auth-wizard.ps1",
+      "kind": "doc",
+      "size": 5071,
+      "category": "keep",
+      "reason": "仓库配置/工具，不属于素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "gh-login-wizard.ps1",
+      "new_path": "gh-login-wizard.ps1",
+      "kind": "doc",
+      "size": 5028,
+      "category": "keep",
+      "reason": "仓库配置/工具，不属于素材",
+      "storage": "git"
+    },
+    {
+      "old_path": "爱尔吉亚共和国旗帜.png",
+      "new_path": "reference/flags/爱尔吉亚共和国旗帜.png",
+      "kind": "image",
+      "size": 882131,
+      "category": "reference/flags",
+      "reason": "阵营旗帜",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/厄普西隆标志.png",
+      "new_path": "reference/flags/厄普西隆标志.png",
+      "kind": "image",
+      "size": 45552,
+      "category": "reference/flags",
+      "reason": "阵营徽标",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/焚风标志.png",
+      "new_path": "reference/flags/焚风标志.png",
+      "kind": "image",
+      "size": 61590,
+      "category": "reference/flags",
+      "reason": "阵营徽标",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/焚风英雄单位(立牌).png",
+      "new_path": "reference/flags/焚风英雄单位-立牌.png",
+      "kind": "image",
+      "size": 1034199,
+      "category": "reference/flags",
+      "reason": "阵营单位立牌",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/焚风英雄单位.png",
+      "new_path": "reference/flags/焚风英雄单位.png",
+      "kind": "image",
+      "size": 609296,
+      "category": "reference/flags",
+      "reason": "阵营单位立绘",
+      "storage": "git"
+    },
+    {
+      "old_path": "该隐兄弟会.png@700w.avif",
+      "new_path": "reference/flags/该隐兄弟会.avif",
+      "kind": "image",
+      "size": 5353,
+      "category": "reference/flags",
+      "reason": "去掉 URL 后缀 @700w",
+      "storage": "git"
+    },
+    {
+      "old_path": "黑色联盟.png",
+      "new_path": "reference/flags/黑色联盟.png",
+      "kind": "image",
+      "size": 300041,
+      "category": "reference/flags",
+      "reason": "阵营旗帜",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/机械神教标志.png",
+      "new_path": "reference/flags/机械神教标志.png",
+      "kind": "image",
+      "size": 930288,
+      "category": "reference/flags",
+      "reason": "阵营徽标",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/联合旗帜.png",
+      "new_path": "reference/flags/联合旗帜-v1.png",
+      "kind": "image",
+      "size": 7503305,
+      "category": "reference/flags",
+      "reason": "自建旗帜 v1",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/联合旗帜2.0.png",
+      "new_path": "reference/flags/联合旗帜-v2.0.png",
+      "kind": "image",
+      "size": 7180044,
+      "category": "reference/flags",
+      "reason": "自建旗帜 v2.0",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/联合旗帜3.5(压缩至20MB以下).png",
+      "new_path": "reference/flags/联合旗帜-v3.5.png",
+      "kind": "image",
+      "size": 20554275,
+      "category": "reference/flags",
+      "reason": "自建旗帜 v3.5；≥20MB 移 Release",
+      "storage": "release"
+    },
+    {
+      "old_path": "待使用/联合旗帜3.6(压缩至20MB以下).png",
+      "new_path": "reference/flags/联合旗帜-v3.6.png",
+      "kind": "image",
+      "size": 19351201,
+      "category": "reference/flags",
+      "reason": "自建旗帜 v3.6",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/神意秘会标志.png",
+      "new_path": "reference/flags/神意秘会标志.png",
+      "kind": "image",
+      "size": 123721,
+      "category": "reference/flags",
+      "reason": "阵营徽标",
+      "storage": "git"
+    },
+    {
+      "old_path": "苏联.jpeg",
+      "new_path": "reference/flags/苏联.jpeg",
+      "kind": "image",
+      "size": 21317,
+      "category": "reference/flags",
+      "reason": "阵营旗帜",
+      "storage": "git"
+    },
+    {
+      "old_path": "同盟国.png",
+      "new_path": "reference/flags/同盟国.png",
+      "kind": "image",
+      "size": 54988,
+      "category": "reference/flags",
+      "reason": "阵营旗帜",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/心灵终结所有阵营旗帜（整合版）.png",
+      "new_path": "reference/flags/心灵终结-所有阵营旗帜.png",
+      "kind": "image",
+      "size": 124955,
+      "category": "reference/flags",
+      "reason": "阵营旗帜合集",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/心灵终结所有子阵营旗帜.png",
+      "new_path": "reference/flags/心灵终结-所有子阵营旗帜.png",
+      "kind": "image",
+      "size": 124941,
+      "category": "reference/flags",
+      "reason": "子阵营旗帜合集",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/中古战锤人类帝国标志.png",
+      "new_path": "reference/flags/中古战锤-人类帝国标志.png",
+      "kind": "image",
+      "size": 310214,
+      "category": "reference/flags",
+      "reason": "阵营徽标",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/1024px-ICA_Logo.png",
+      "new_path": "reference/icons/ICA标志-1024.png",
+      "kind": "image",
+      "size": 172444,
+      "category": "reference/icons",
+      "reason": "作品徽标 1024px 版本",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/ICA标志.png",
+      "new_path": "reference/icons/ICA标志.png",
+      "kind": "image",
+      "size": 295818,
+      "category": "reference/icons",
+      "reason": "作品徽标",
+      "storage": "git"
+    },
+    {
+      "old_path": "Wolverine_Eliminatable_Providence_2021.png",
+      "new_path": "reference/icons/Wolverine_Eliminatable_Providence_2021.png",
+      "kind": "image",
+      "size": 144248,
+      "category": "reference/icons",
+      "reason": "作品角色图标，可读英文名保留",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/1.冒险的终点--记《查理九世》27册群像曲 - 茶色岛 _ 心宸er _ 晏卿.mp3",
+      "new_path": "reference/music/冒险的终点--记《查理九世》27册群像曲 - 茶色岛 _ 心宸er _ 晏卿.mp3",
+      "kind": "audio",
+      "size": 12257868,
+      "category": "reference/music",
+      "reason": "去掉播放序号",
+      "storage": "git"
+    },
+    {
+      "old_path": "2.轻 《我的三体·第四季》-小晴 -ED.mp3",
+      "new_path": "reference/music/轻 《我的三体·第四季》- 小晴 -ED.mp3",
+      "kind": "audio",
+      "size": 4865945,
+      "category": "reference/music",
+      "reason": "去掉播放序号",
+      "storage": "git"
+    },
+    {
+      "old_path": "2.去看星星好不好 -陈翌朦（TV Version）.mp3",
+      "new_path": "reference/music/去看星星好不好 - 陈翌朦（TV Version）.mp3",
+      "kind": "audio",
+      "size": 10089596,
+      "category": "reference/music",
+      "reason": "去掉播放序号",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/2.权御天下 (2025官方重置版) -洛天依 .mp3",
+      "new_path": "reference/music/权御天下 (2025官方重置版) - 洛天依.mp3",
+      "kind": "audio",
+      "size": 9917834,
+      "category": "reference/music",
+      "reason": "去掉播放序号与尾部空格",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/1.希灵的救世日常 (《希灵纪元》动画片头曲)-七海Nana7mi,阿梓,小可学妹.mp3",
+      "new_path": "reference/music/希灵的救世日常 (《希灵纪元》动画片头曲)-七海Nana7mi,阿梓,小可学妹.mp3",
+      "kind": "audio",
+      "size": 7830687,
+      "category": "reference/music",
+      "reason": "去掉播放序号",
+      "storage": "git"
+    },
+    {
+      "old_path": "1.夜航星 (Night Voyager) - 蔡明希（不才）; 三体宇宙.mp3",
+      "new_path": "reference/music/夜航星 (Night Voyager) - 蔡明希（不才）; 三体宇宙.mp3",
+      "kind": "audio",
+      "size": 12615478,
+      "category": "reference/music",
+      "reason": "去掉播放序号",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/2.英雄主义（在虚无中永存） -大叔很下饭 .mp3",
+      "new_path": "reference/music/英雄主义（在虚无中永存） - 大叔很下饭.mp3",
+      "kind": "audio",
+      "size": 5241151,
+      "category": "reference/music",
+      "reason": "去掉播放序号与尾部空格",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/2.坠落 - 吕子健 _ 张琦 _ 朱旭.mp3",
+      "new_path": "reference/music/坠落 - 吕子健 _ 张琦 _ 朱旭.mp3",
+      "kind": "audio",
+      "size": 9357020,
+      "category": "reference/music",
+      "reason": "去掉播放序号",
+      "storage": "git"
+    },
+    {
+      "old_path": "1.Constant Moderato Piano Arrange -Mitsukiyo .mp3",
+      "new_path": "reference/music/Constant Moderato Piano Arrange - Mitsukiyo.mp3",
+      "kind": "audio",
+      "size": 7951823,
+      "category": "reference/music",
+      "reason": "去掉播放序号与尾部空格",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/1.SCP-012-未完乐章.mp3",
+      "new_path": "reference/music/SCP-012-未完乐章.mp3",
+      "kind": "audio",
+      "size": 3249760,
+      "category": "reference/music",
+      "reason": "去掉播放序号",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/Abyssal Water Portal.mp4",
+      "new_path": "reference/portals/Abyssal Water Portal.mp4",
+      "kind": "video",
+      "size": 6684794,
+      "category": "reference/portals",
+      "reason": "门户动画",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/Ancient Forest Rune Portal.mp4",
+      "new_path": "reference/portals/Ancient Forest Rune Portal.mp4",
+      "kind": "video",
+      "size": 5455987,
+      "category": "reference/portals",
+      "reason": "门户动画",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/Arcane Sigil Portal.mp4",
+      "new_path": "reference/portals/Arcane Sigil Portal.mp4",
+      "kind": "video",
+      "size": 2155849,
+      "category": "reference/portals",
+      "reason": "门户动画",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/Celestial Galaxy Portal.mp4",
+      "new_path": "reference/portals/Celestial Galaxy Portal.mp4",
+      "kind": "video",
+      "size": 4996373,
+      "category": "reference/portals",
+      "reason": "门户动画",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/Clockwork Mechanical Portal.mp4",
+      "new_path": "reference/portals/Clockwork Mechanical Portal.mp4",
+      "kind": "video",
+      "size": 6420897,
+      "category": "reference/portals",
+      "reason": "门户动画",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/Lava Inferno Portal.mp4",
+      "new_path": "reference/portals/Lava Inferno Portal.mp4",
+      "kind": "video",
+      "size": 7088150,
+      "category": "reference/portals",
+      "reason": "门户动画",
+      "storage": "git"
+    },
+    {
+      "old_path": "咖啡杯与书本（渲染图）.png",
+      "new_path": "reference/renders/咖啡杯与书本-渲染图.png",
+      "kind": "image",
+      "size": 2174255,
+      "category": "reference/renders",
+      "reason": "渲染图",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/坎巴拉太空计划背景.png",
+      "new_path": "reference/renders/坎巴拉太空计划背景.png",
+      "kind": "image",
+      "size": 1308287,
+      "category": "reference/renders",
+      "reason": "场景背景",
+      "storage": "git"
+    },
+    {
+      "old_path": "椅子（渲染图）.png",
+      "new_path": "reference/renders/椅子-渲染图.png",
+      "kind": "image",
+      "size": 2877942,
+      "category": "reference/renders",
+      "reason": "渲染图",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/camera-shutter.wav",
+      "new_path": "reference/sfx/camera-shutter.wav",
+      "kind": "audio",
+      "size": 105884,
+      "category": "reference/sfx",
+      "reason": "音效",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/466d674b4679ef0e2a85e4b82e11ffdb.jpeg@wm_2,t_55m+.jpg",
+      "new_path": "waiting/images/待识别-001.jpg",
+      "kind": "image",
+      "size": 62514,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "466d674b4679ef0e2a85e4b82e11ffdb.jpeg@wm_2,t_55m+.png",
+      "new_path": "waiting/images/待识别-001.png",
+      "kind": "image",
+      "size": 179755,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/91529822720e0cf3d7cae5da830de51fbe096b637cf4.jpeg",
+      "new_path": "waiting/images/待识别-002.jpeg",
+      "kind": "image",
+      "size": 52714,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "91529822720e0cf3d7cae5da830de51fbe096b637cf4.png",
+      "new_path": "waiting/images/待识别-002.png",
+      "kind": "image",
+      "size": 60868,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "u=2872556269,1602546337&fm=253&fmt=auto&app=138&f=JPEG.png",
+      "new_path": "waiting/images/待识别-003.png",
+      "kind": "image",
+      "size": 69806,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "u=2872556269,1602546337&fm=253&fmt=auto&app=138&f=JPEG.psd",
+      "new_path": "waiting/images/待识别-003.psd",
+      "kind": "image",
+      "size": 297318,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "u=2872556269,1602546337&fm=253&fmt=auto&app=138&f=JPEG.webp",
+      "new_path": "waiting/images/待识别-003.webp",
+      "kind": "image",
+      "size": 5954,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "u=2316499367,2738388758&fm=253&fmt=auto&app=138&f=JPEG.png",
+      "new_path": "waiting/images/待识别-004.png",
+      "kind": "image",
+      "size": 208115,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "u=3682249723,2480195331&fm=225&app=113&f=JPEG.png",
+      "new_path": "waiting/images/待识别-005.png",
+      "kind": "image",
+      "size": 157270,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/a5c27d1ed21b0ef41bd504bccf9d46da81cb38db9082.png",
+      "new_path": "waiting/images/待识别-006.png",
+      "kind": "image",
+      "size": 1118839,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/a5c27d1ed21b0ef41bd504bccf9d46da81cb38db9082.webp",
+      "new_path": "waiting/images/待识别-006.webp",
+      "kind": "image",
+      "size": 64026,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/00.png",
+      "new_path": "waiting/images/待识别-007.png",
+      "kind": "image",
+      "size": 13075,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/01.png",
+      "new_path": "waiting/images/待识别-008.png",
+      "kind": "image",
+      "size": 6776,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/03(1).png",
+      "new_path": "waiting/images/待识别-009.png",
+      "kind": "image",
+      "size": 3161,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/04.png",
+      "new_path": "waiting/images/待识别-010.png",
+      "kind": "image",
+      "size": 4166,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/05.png",
+      "new_path": "waiting/images/待识别-011.png",
+      "kind": "image",
+      "size": 850,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/300.jpeg",
+      "new_path": "waiting/images/待识别-012.jpeg",
+      "kind": "image",
+      "size": 5951,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/42a98226cffc1e1781ac54aa4390f603738de91e.webp",
+      "new_path": "waiting/images/待识别-013.webp",
+      "kind": "image",
+      "size": 10760,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/8601a18b87d6277f9e2f09e4c7720830e924b999569e.webp",
+      "new_path": "waiting/images/待识别-014.webp",
+      "kind": "image",
+      "size": 37344,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/All.png",
+      "new_path": "waiting/images/待识别-015.png",
+      "kind": "image",
+      "size": 48616,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/323_171122134601_1_lit.jpg",
+      "new_path": "waiting/images/待识别-016.jpg",
+      "kind": "image",
+      "size": 56669,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/35D9531065F33BDF34A026C965AA9049.jpg",
+      "new_path": "waiting/images/待识别-017.jpg",
+      "kind": "image",
+      "size": 63512,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "b21bb051f8198618367a107163bb39738bd4b21c48b5.png",
+      "new_path": "waiting/images/待识别-018.png",
+      "kind": "image",
+      "size": 69104,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/8c3bf5f2ccbdfb8c554c030afae614e0a718fc0f.jpg",
+      "new_path": "waiting/images/待识别-019.jpg",
+      "kind": "image",
+      "size": 78782,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/1b91f303918fa0ec45b408d72b9759ee3c6ddbbe.jpg",
+      "new_path": "waiting/images/待识别-020.jpg",
+      "kind": "image",
+      "size": 97840,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/2c760cf2-afb1-4d43-9f7e-2dd7dfbcbe62.webp",
+      "new_path": "waiting/images/待识别-021.webp",
+      "kind": "image",
+      "size": 111208,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/0D00A0508D2CAC9350A78B08A65B386E.jpg",
+      "new_path": "waiting/images/待识别-022.jpg",
+      "kind": "image",
+      "size": 250062,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/7EB0BED6405AF099849F1885859A8EA9.jpg",
+      "new_path": "waiting/images/待识别-023.jpg",
+      "kind": "image",
+      "size": 281894,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/2934F3053D9B1B1A5702DF18162F2EE4.jpg",
+      "new_path": "waiting/images/待识别-024.jpg",
+      "kind": "image",
+      "size": 346380,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/421F048D8283217E1F0D34F19C986749.jpg",
+      "new_path": "waiting/images/待识别-025.jpg",
+      "kind": "image",
+      "size": 606133,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/8435e5dde71190ef76c6250521518a16fdfaae51ca9c.webp",
+      "new_path": "waiting/images/待识别-026.webp",
+      "kind": "image",
+      "size": 680134,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "待使用/27C077867CC870B845A69789AF7A5AAD.jpg",
+      "new_path": "waiting/images/待识别-027.jpg",
+      "kind": "image",
+      "size": 858350,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    },
+    {
+      "old_path": "v2-c8b96637eaea859414089d07f17e1781_r.png",
+      "new_path": "waiting/images/待识别-028.png",
+      "kind": "image",
+      "size": 2056842,
+      "category": "waiting/images",
+      "reason": "机器名/未命名，待人工识别",
+      "storage": "git"
+    }
+  ]
+}
