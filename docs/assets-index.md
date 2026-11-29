@@ -144,3 +144,7 @@ projects/video-compat/   本次视频工程源码（迁移后新建）
 | `waiting/images/待识别-028.png` | `v2-c8b96637eaea859414089d07f17e1781_r.png` | image | 2008.6 KB | waiting/images | 机器名/未命名，待人工识别 | git |
 
 > 说明：来源与许可未逐项登记；用户已确认本批素材仅作非商业用途，不追究版权。`release` 行将在迁移票中移到 GitHub Release，仓内只留本索引。
+
+## 大文件下载
+
+- `reference/flags/联合旗帜-v3.5.png`（20.55 MB）— [GitHub Release assets-2026-11](https://github.com/pyt2023/DonHua/releases/download/assets-2026-11/%E8%81%94%E5%90%88%E6%97%97%E5%B8%9C-v3.5.png)
