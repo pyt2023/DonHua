@@ -1,0 +1,11 @@
+{
+  "file": "voice/744d3bb6af4b82f7.sapi.wav",
+  "seconds": 5.16,
+  "words": [],
+  "key": "744d3bb6af4b82f7",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "原文件不动，输出另存为「_兼容修复」。",
+  "provider": "sapi"
+}

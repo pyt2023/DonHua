@@ -1,0 +1,11 @@
+{
+  "file": "voice/170f05095a55e6f9.sapi.wav",
+  "seconds": 5.59,
+  "words": [],
+  "key": "170f05095a55e6f9",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "只有编码、B 帧、参考帧不达标才重新编码。",
+  "provider": "sapi"
+}

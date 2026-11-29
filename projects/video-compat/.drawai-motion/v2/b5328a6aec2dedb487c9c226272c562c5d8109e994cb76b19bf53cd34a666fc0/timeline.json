@@ -1,0 +1,196 @@
+{
+  "version": 1,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 1221,
+  "shots": [
+    {
+      "id": "shot-1",
+      "file": "scene-0.tsx",
+      "startFrame": 0,
+      "durationFrames": 525
+    },
+    {
+      "id": "shot-2",
+      "file": "scene-1.tsx",
+      "startFrame": 525,
+      "durationFrames": 452
+    },
+    {
+      "id": "shot-3",
+      "file": "scene-2.tsx",
+      "startFrame": 977,
+      "durationFrames": 150
+    },
+    {
+      "id": "shot-4",
+      "file": "scene-3.tsx",
+      "startFrame": 1127,
+      "durationFrames": 94
+    }
+  ],
+  "narration": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "cps": 4.8,
+    "fit": "grow"
+  },
+  "audio": [
+    {
+      "id": "voice-shot-1-1",
+      "file": "voice/ddedcd6b02f92314.mp3",
+      "role": "voice",
+      "from": 8,
+      "durationInFrames": 121,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-1-2",
+      "file": "voice/744d3bb6af4b82f7.mp3",
+      "role": "voice",
+      "from": 137,
+      "durationInFrames": 155,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-1-3",
+      "file": "voice/9b615c71abc9c567.mp3",
+      "role": "voice",
+      "from": 300,
+      "durationInFrames": 77,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-1-4",
+      "file": "voice/7742b300b3b8ef84.mp3",
+      "role": "voice",
+      "from": 385,
+      "durationInFrames": 120,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-2-1",
+      "file": "voice/a20aaa51cf52761f.mp3",
+      "role": "voice",
+      "from": 533,
+      "durationInFrames": 69,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-2-2",
+      "file": "voice/989316c3650ec7e4.mp3",
+      "role": "voice",
+      "from": 610,
+      "durationInFrames": 188,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-2-3",
+      "file": "voice/5faea46b6f40af96.mp3",
+      "role": "voice",
+      "from": 806,
+      "durationInFrames": 159,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-3-1",
+      "file": "voice/b9382ff1e8bb9502.mp3",
+      "role": "voice",
+      "from": 985,
+      "durationInFrames": 125,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    }
+  ],
+  "subtitles": [
+    {
+      "startFrame": 8,
+      "endFrame": 129,
+      "text": "处理完自动复检，红叉变绿勾。",
+      "shot": "shot-1"
+    },
+    {
+      "startFrame": 137,
+      "endFrame": 292,
+      "text": "原文件不动，输出另存为「_兼容修复」。",
+      "shot": "shot-1"
+    },
+    {
+      "startFrame": 300,
+      "endFrame": 377,
+      "text": "分辨率也保持不变。",
+      "shot": "shot-1"
+    },
+    {
+      "startFrame": 385,
+      "endFrame": 505,
+      "text": "同一条片子，现在电视能播了。",
+      "shot": "shot-1"
+    },
+    {
+      "startFrame": 533,
+      "endFrame": 602,
+      "text": "这些不是玄学。",
+      "shot": "shot-2"
+    },
+    {
+      "startFrame": 610,
+      "endFrame": 798,
+      "text": "Level 决定解码缓冲，连续 B 帧超过两个老芯片就吃力。",
+      "shot": "shot-2"
+    },
+    {
+      "startFrame": 806,
+      "endFrame": 965,
+      "text": "音频 AAC 48k、moov 前置，电视才认。",
+      "shot": "shot-2"
+    },
+    {
+      "startFrame": 985,
+      "endFrame": 1110,
+      "text": "需要的话，工具获取方式见简介。",
+      "shot": "shot-3"
+    }
+  ]
+}

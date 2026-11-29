@@ -1,0 +1,11 @@
+{
+  "file": "voice/7d946c1d78f88006.sapi.wav",
+  "seconds": 1.94,
+  "words": [],
+  "key": "7d946c1d78f88006",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "别急着转码。",
+  "provider": "sapi"
+}

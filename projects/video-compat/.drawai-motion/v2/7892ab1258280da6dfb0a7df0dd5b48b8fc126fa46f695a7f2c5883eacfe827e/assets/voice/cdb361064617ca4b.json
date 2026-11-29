@@ -1,0 +1,11 @@
+{
+  "file": "voice/cdb361064617ca4b.sapi.wav",
+  "seconds": 3.41,
+  "words": [],
+  "key": "cdb361064617ca4b",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "进度条会告诉你还要多久。",
+  "provider": "sapi"
+}

@@ -1,0 +1,11 @@
+{
+  "file": "voice/a20aaa51cf52761f.sapi.wav",
+  "seconds": 2.28,
+  "words": [],
+  "key": "a20aaa51cf52761f",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "这些不是玄学。",
+  "provider": "sapi"
+}

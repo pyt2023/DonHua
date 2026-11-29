@@ -1,0 +1,11 @@
+{
+  "file": "voice/9b615c71abc9c567.sapi.wav",
+  "seconds": 2.54,
+  "words": [],
+  "key": "9b615c71abc9c567",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "分辨率也保持不变。",
+  "provider": "sapi"
+}

@@ -1,0 +1,11 @@
+{
+  "file": "voice/a7f1baf4e366b365.sapi.wav",
+  "seconds": 3.01,
+  "words": [],
+  "key": "a7f1baf4e366b365",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "老电视的硬解直接拒播。",
+  "provider": "sapi"
+}

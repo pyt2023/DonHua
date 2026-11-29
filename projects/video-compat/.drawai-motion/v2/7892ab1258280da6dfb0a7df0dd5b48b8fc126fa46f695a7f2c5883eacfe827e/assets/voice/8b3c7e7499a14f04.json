@@ -1,0 +1,11 @@
+{
+  "file": "voice/8b3c7e7499a14f04.sapi.wav",
+  "seconds": 3.43,
+  "words": [],
+  "key": "8b3c7e7499a14f04",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "选中文件，点一键处理。",
+  "provider": "sapi"
+}

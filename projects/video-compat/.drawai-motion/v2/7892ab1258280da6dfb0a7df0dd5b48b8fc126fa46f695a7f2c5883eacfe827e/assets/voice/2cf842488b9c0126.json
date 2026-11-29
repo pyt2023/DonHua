@@ -1,0 +1,11 @@
+{
+  "file": "voice/2cf842488b9c0126.sapi.wav",
+  "seconds": 5.43,
+  "words": [],
+  "key": "2cf842488b9c0126",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "音频或封装问题直接复制视频流，几秒完成。",
+  "provider": "sapi"
+}

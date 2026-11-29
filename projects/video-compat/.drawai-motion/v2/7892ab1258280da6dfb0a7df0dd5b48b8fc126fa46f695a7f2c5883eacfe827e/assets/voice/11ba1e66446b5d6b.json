@@ -1,0 +1,11 @@
+{
+  "file": "voice/11ba1e66446b5d6b.sapi.wav",
+  "seconds": 3.95,
+  "words": [],
+  "key": "11ba1e66446b5d6b",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "电脑能放，电视说格式不支持。",
+  "provider": "sapi"
+}

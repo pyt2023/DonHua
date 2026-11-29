@@ -1,0 +1,11 @@
+{
+  "file": "voice/e1bd812e8296c37f.sapi.wav",
+  "seconds": 7.47,
+  "words": [],
+  "key": "e1bd812e8296c37f",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "Level 高过 4.1、B 帧太多、moov 在文件尾——老电视直接拒播。",
+  "provider": "sapi"
+}

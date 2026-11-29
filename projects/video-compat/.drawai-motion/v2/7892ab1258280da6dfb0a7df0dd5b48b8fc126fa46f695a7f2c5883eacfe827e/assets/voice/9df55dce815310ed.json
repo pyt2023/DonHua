@@ -1,0 +1,11 @@
+{
+  "file": "voice/9df55dce815310ed.sapi.wav",
+  "seconds": 5.52,
+  "words": [],
+  "key": "9df55dce815310ed",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "Level 高过 4.1、B 帧太多、moov 在文件尾。",
+  "provider": "sapi"
+}

@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "durationInFrames": 1479,
+  "shots": [
+    {
+      "id": "shot-1",
+      "file": "scene-0.tsx",
+      "startFrame": 0,
+      "durationFrames": 263
+    },
+    {
+      "id": "shot-2",
+      "file": "scene-1.tsx",
+      "startFrame": 263,
+      "durationFrames": 285
+    },
+    {
+      "id": "shot-3",
+      "file": "scene-2.tsx",
+      "startFrame": 548,
+      "durationFrames": 447
+    },
+    {
+      "id": "shot-4",
+      "file": "scene-3.tsx",
+      "startFrame": 995,
+      "durationFrames": 484
+    }
+  ],
+  "narration": {
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "rate": "+10%",
+    "pitch": "+0Hz",
+    "cps": 4.8,
+    "fit": "grow"
+  },
+  "audio": [
+    {
+      "id": "voice-shot-1-1",
+      "file": "voice/11ba1e66446b5d6b.mp3",
+      "role": "voice",
+      "from": 8,
+      "durationInFrames": 119,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-1-2",
+      "file": "voice/acc759e4bf3bcd9f.mp3",
+      "role": "voice",
+      "from": 135,
+      "durationInFrames": 116,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-2-1",
+      "file": "voice/913b8411aa216422.mp3",
+      "role": "voice",
+      "from": 271,
+      "durationInFrames": 225,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-3-1",
+      "file": "voice/195287095f7e8a86.mp3",
+      "role": "voice",
+      "from": 556,
+      "durationInFrames": 109,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-3-2",
+      "file": "voice/2b57464356427420.mp3",
+      "role": "voice",
+      "from": 673,
+      "durationInFrames": 225,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-3-3",
+      "file": "voice/5af99f8e79f14ff7.mp3",
+      "role": "voice",
+      "from": 906,
+      "durationInFrames": 77,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-4-1",
+      "file": "voice/8b3c7e7499a14f04.mp3",
+      "role": "voice",
+      "from": 1003,
+      "durationInFrames": 103,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-4-2",
+      "file": "voice/2cf842488b9c0126.mp3",
+      "role": "voice",
+      "from": 1114,
+      "durationInFrames": 163,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    },
+    {
+      "id": "voice-shot-4-3",
+      "file": "voice/8e1072488b767688.mp3",
+      "role": "voice",
+      "from": 1285,
+      "durationInFrames": 168,
+      "gainDb": 0,
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "trimStart": 0,
+      "loop": false,
+      "duck": false
+    }
+  ],
+  "subtitles": [
+    {
+      "startFrame": 8,
+      "endFrame": 127,
+      "text": "电脑能放，电视说格式不支持。",
+      "shot": "shot-1"
+    },
+    {
+      "startFrame": 135,
+      "endFrame": 251,
+      "text": "不是电视坏了，是参数太新。",
+      "shot": "shot-1"
+    },
+    {
+      "startFrame": 271,
+      "endFrame": 496,
+      "text": "Level 高过 4.1、B 帧太多、moov 在文件尾——老电视直接拒播。",
+      "shot": "shot-2"
+    },
+    {
+      "startFrame": 556,
+      "endFrame": 665,
+      "text": "把视频或整个文件夹拖进来。",
+      "shot": "shot-3"
+    },
+    {
+      "startFrame": 673,
+      "endFrame": 898,
+      "text": "它逐个检查编码、Level、连续 B 帧、参考帧、音频和封装。",
+      "shot": "shot-3"
+    },
+    {
+      "startFrame": 906,
+      "endFrame": 983,
+      "text": "红叉就是差在哪。",
+      "shot": "shot-3"
+    },
+    {
+      "startFrame": 1003,
+      "endFrame": 1106,
+      "text": "选中文件，点一键处理。",
+      "shot": "shot-4"
+    },
+    {
+      "startFrame": 1114,
+      "endFrame": 1277,
+      "text": "音频或封装问题直接复制视频流，几秒完成。",
+      "shot": "shot-4"
+    },
+    {
+      "startFrame": 1285,
+      "endFrame": 1453,
+      "text": "只有编码、B 帧、参考帧不达标才重新编码。",
+      "shot": "shot-4"
+    }
+  ]
+}

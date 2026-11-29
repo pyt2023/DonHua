@@ -1,0 +1,11 @@
+{
+  "file": "voice/989316c3650ec7e4.sapi.wav",
+  "seconds": 6.24,
+  "words": [],
+  "key": "989316c3650ec7e4",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "Level 决定解码缓冲，连续 B 帧超过两个老芯片就吃力。",
+  "provider": "sapi"
+}

@@ -1,0 +1,11 @@
+{
+  "file": "voice/ddedcd6b02f92314.sapi.wav",
+  "seconds": 4.02,
+  "words": [],
+  "key": "ddedcd6b02f92314",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "处理完自动复检，红叉变绿勾。",
+  "provider": "sapi"
+}

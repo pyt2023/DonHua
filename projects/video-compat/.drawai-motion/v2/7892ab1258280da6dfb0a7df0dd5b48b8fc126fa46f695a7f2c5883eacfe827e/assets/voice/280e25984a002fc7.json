@@ -1,0 +1,11 @@
+{
+  "file": "voice/280e25984a002fc7.sapi.wav",
+  "seconds": 3.63,
+  "words": [],
+  "key": "280e25984a002fc7",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "把视频或整个文件夹拖进来。",
+  "provider": "sapi"
+}

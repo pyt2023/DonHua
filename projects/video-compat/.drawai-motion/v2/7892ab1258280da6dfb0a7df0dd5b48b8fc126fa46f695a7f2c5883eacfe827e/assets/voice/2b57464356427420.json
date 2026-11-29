@@ -1,0 +1,11 @@
+{
+  "file": "voice/2b57464356427420.sapi.wav",
+  "seconds": 7.47,
+  "words": [],
+  "key": "2b57464356427420",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "它逐个检查编码、Level、连续 B 帧、参考帧、音频和封装。",
+  "provider": "sapi"
+}

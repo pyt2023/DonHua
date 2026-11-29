@@ -1,0 +1,11 @@
+{
+  "file": "voice/e8ed7b4824b3e468.sapi.wav",
+  "seconds": 5.27,
+  "words": [],
+  "key": "e8ed7b4824b3e468",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "音频 AAC 48k、moov 前置，电视才认。",
+  "provider": "sapi"
+}

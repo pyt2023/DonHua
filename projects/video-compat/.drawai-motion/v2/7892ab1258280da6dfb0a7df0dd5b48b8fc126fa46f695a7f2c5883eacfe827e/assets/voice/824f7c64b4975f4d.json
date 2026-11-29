@@ -1,0 +1,11 @@
+{
+  "file": "voice/824f7c64b4975f4d.sapi.wav",
+  "seconds": 3.84,
+  "words": [],
+  "key": "824f7c64b4975f4d",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "不是电视坏了，是参数太新。",
+  "provider": "sapi"
+}

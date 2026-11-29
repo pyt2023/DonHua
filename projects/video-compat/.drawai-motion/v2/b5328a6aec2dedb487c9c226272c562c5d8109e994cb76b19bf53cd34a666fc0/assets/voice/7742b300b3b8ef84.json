@@ -1,0 +1,11 @@
+{
+  "file": "voice/7742b300b3b8ef84.sapi.wav",
+  "seconds": 3.98,
+  "words": [],
+  "key": "7742b300b3b8ef84",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+10%",
+  "pitch": "+0Hz",
+  "text": "同一条片子，现在电视能播了。",
+  "provider": "sapi"
+}

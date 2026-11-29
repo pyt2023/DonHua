@@ -1,0 +1,11 @@
+{
+  "file": "voice/6cabd5068e8379e9.sapi.wav",
+  "seconds": 2.55,
+  "words": [],
+  "key": "6cabd5068e8379e9",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "+2%",
+  "pitch": "+0Hz",
+  "text": "红叉就是差在哪。",
+  "provider": "sapi"
+}
