@@ -1,0 +1,86 @@
+{
+  "format": "dsh-drawai",
+  "schemaVersion": 1,
+  "id": "c3510951-bc50-4806-9aec-8618e763cd52",
+  "pages": [
+    {
+      "id": "8ef4540b-ed71-437d-abab-159841cc72d1",
+      "name": "第 1 页",
+      "doc": {
+        "version": 2,
+        "meta": {
+          "layout": "none",
+          "pageIndex": 0,
+          "pageCount": 1,
+          "pageNames": [
+            "第 1 页"
+          ]
+        },
+        "nodes": [
+          {
+            "id": "n1",
+            "label": "主片 B",
+            "style": "shape=image;imageAspect=0;image=data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20160%2090%22%3E%3Crect%20width%3D%22160%22%20height%3D%2290%22%20fill%3D%22%231f1f1f%22%2F%3E%3Ccircle%20cx%3D%2280%22%20cy%3D%2245%22%20r%3D%2220%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.92%22%2F%3E%3Cpath%20d%3D%22M74%2035%20L74%2055%20L94%2045%20Z%22%20fill%3D%22%231f1f1f%22%2F%3E%3C%2Fsvg%3E;",
+            "w": 640,
+            "h": 360,
+            "data": {
+              "drawaiMedia": "1",
+              "drawaiMotion": "1",
+              "motion": {
+                "version": 1,
+                "mode": "animation",
+                "width": 1920,
+                "height": 1080,
+                "fps": 30,
+                "duration": 40.7,
+                "prompt": "《视频一键处理工具》介绍片 B 段：对比→参数卡→CTA→结束卡。方向 A 明亮工具感。",
+                "project": ".drawai-motion\\v2\\b5328a6aec2dedb487c9c226272c562c5d8109e994cb76b19bf53cd34a666fc0"
+              },
+              "duration": "40.7"
+            },
+            "x": 40,
+            "y": 40
+          },
+          {
+            "id": "n2",
+            "label": "【分镜表】\n| 镜头 | 帧区间 | 镜头卡 | 这一镜要做什么 | 屏幕上出现什么 | 文案 / 声音 |\n| --- | --- | --- | --- | --- | --- |\n| shot-1 | 0–524f | — | 对比 + 安全点 | 处理前红叉 → 处理后绿勾；输出 `_兼容修复`；原文件时间戳不变；分辨率保持原值 | 处理完自动复检，红叉变绿勾。原文件不动，输出另存为「_兼容修复」。分辨率也保持不变。同一条片子，现在电视能播了。 |\n| shot-2 | 525–976f | — | 参数卡：一句原理 | 四格 High@4.1 / 连续B=2 / AAC 48k / faststart；底部一句原理条 | 这些不是玄学。Level 决定解码缓冲，连续 B 帧超过两个老芯片就吃力。音频 AAC 48k、moov 前置，电视才认。 |\n| shot-3 | 977–1126f | — | 收尾 CTA | 工具窗口定格 +「工具获取方式见简介」 | 需要的话，工具获取方式见简介。 |\n| shot-4 | 1127–1220f | — | 结束卡 | 工具名「视频一键处理工具」+ VideoCheckTool.exe + v1.3.0 | — |",
+            "style": "rounded=0;whiteSpace=wrap;html=1;fontSize=12;fontFamily=monospace;fillColor=none;strokeColor=#c8c2b4;text=1;align=left;verticalAlign=top;",
+            "w": 700,
+            "h": 262,
+            "data": {},
+            "x": 820,
+            "y": 40
+          },
+          {
+            "id": "n3",
+            "label": "【风格】\npage #F3F6FA / ink #0F172A / muted #475569 / accent #2E6FE8 / surface #FFFFFF / border #E2E8F0 / font \"Microsoft YaHei UI\" / mono Consolas",
+            "style": "rounded=0;whiteSpace=wrap;html=1;fontSize=12;fontFamily=monospace;fillColor=none;strokeColor=#c8c2b4;text=1;align=left;verticalAlign=top;",
+            "w": 440,
+            "h": 100,
+            "x": 820,
+            "y": 358
+          },
+          {
+            "id": "n4",
+            "label": "【旁白】\n## shot-1\n处理完自动复检，红叉变绿勾。\n原文件不动，输出另存为「_兼容修复」。\n分辨率也保持不变。\n同一条片子，现在电视能播了。\n## shot-2\n这些不是玄学。\nLevel 决定解码缓冲，连续 B 帧超过两个老芯片就吃力。\n音频 AAC 48k、moov 前置，电视才认。\n## shot-3\n需要的话，工具获取方式见简介。",
+            "style": "rounded=0;whiteSpace=wrap;html=1;fontSize=12;fontFamily=monospace;fillColor=none;strokeColor=#c8c2b4;text=1;align=left;verticalAlign=top;",
+            "w": 440,
+            "h": 244,
+            "x": 820,
+            "y": 514
+          }
+        ],
+        "edges": [],
+        "layers": [
+          {
+            "id": "1",
+            "name": "",
+            "visible": true,
+            "locked": false
+          }
+        ],
+        "labels": []
+      }
+    }
+  ]
+}
