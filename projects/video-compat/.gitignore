@@ -1,0 +1,6 @@
+# 视频工程运行时：字体、bundle、渲染中间帧、缓存
+.drawai-cache/
+.drawai-motion/**/.out/
+.drawai-motion/**/assets/fonts/
+.drawai-motion/**/assets/voice/*.sapi.wav
+remotion-env-check/
